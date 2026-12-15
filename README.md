@@ -41,10 +41,10 @@ pagamentos em EC2, o security group dele e os discos foram criados à mão no co
 ## Evidências
 | O que mostra | Print |
 |---|---|
-| O plano do agente e a minha aprovação | ![plano](1-plan and go.png) |
-| Os agentes e o CLAUDE.md no repositório | ![agentes](2-agents and claudemd.png) |
+| O plano do agente e a minha aprovação | ![plano](1-plan-and-go.png) |
+| Os agentes e o CLAUDE.md no repositório | ![agentes](2-agents-and-claudemd.png) |
 | O inventário com o custo por mês e o total | ![inventário](4-inventorymd.png) |
-| Os riscos e a minha decisão | ![decisão](6-inventory github.png) |
+| Os riscos e a minha decisão | ![decisão](6-inventory-github.png) |
 
 ## Como funciona
 1. A NovaPay roda numa conta AWS, criada por uma stack do CloudFormation, mais recursos criados à mão.
